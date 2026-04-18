@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+  <title>Этапы создания сайта · Интерактив</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="logo">✦ web.stages</div>
+      <nav class="nav">
+        <a href="#" class="nav-link active" data-page="research">Исследование</a>
+        <a href="#" class="nav-link" data-page="design">Дизайн</a>
+        <a href="#" class="nav-link" data-page="layout">Вёрстка</a>
+        <a href="#" class="nav-link" data-page="development">Разработка</a>
+      </nav>
+      <div class="theme-toggle" id="themeToggle" aria-label="Переключить тему">
+        <i class="fas fa-moon"></i>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="pre-title">особенности и этапы создания веб-сайта</div>
+      <h1>Процесс создания<br>веб-сайта</h1>
+      <div class="subhead">от идеи до интерактивного цифрового опыта</div>
+      <a class="btn-primary" id="exploreBtn">
+        Изучить этапы <i class="fas fa-arrow-right"></i>
+      </a>
+    </section>
+
+    <div class="stages-grid">
+      <div class="stage-card">
+        <div class="card-number">01</div>
+        <h3>Исследование</h3>
+        <p class="stage-description">Анализ и стратегия</p>
+        <div class="card-btn" data-stage="research">
+          Подробнее <i class="fas fa-arrow-up-right-from-square"></i>
+        </div>
+      </div>
+      <div class="stage-card">
+        <div class="card-number">02</div>
+        <h3>Дизайн</h3>
+        <p class="stage-description">UI / UX концепция</p>
+        <div class="card-btn" data-stage="design">
+          Подробнее <i class="fas fa-arrow-up-right-from-square"></i>
+        </div>
+      </div>
+      <div class="stage-card">
+        <div class="card-number">03</div>
+        <h3>Вёрстка</h3>
+        <p class="stage-description">HTML & CSS структура</p>
+        <div class="card-btn" data-stage="layout">
+          Подробнее <i class="fas fa-arrow-up-right-from-square"></i>
+        </div>
+      </div>
+      <div class="stage-card">
+        <div class="card-number">04</div>
+        <h3>Разработка</h3>
+        <p class="stage-description">JavaScript & интерактив</p>
+        <div class="card-btn" data-stage="development">
+          Подробнее <i class="fas fa-arrow-up-right-from-square"></i>
+        </div>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <div class="author-info">
+        <span class="author-name">Работу выполняла:</span> студентка 1 курса группы ИСП351 Скворцова Александра
+      </div>
+      <!-- Замени keenwiix на свой username, если нужно -->
+      <a href="https://t.me/keenwiix" target="_blank" class="contact-btn" id="contactButton">
+        <i class="fab fa-telegram-plane"></i> Связаться
+      </a>
+    </footer>
+  </div>
+
+  <div id="liveToast" class="toast-message">
+    <i class="fas fa-paper-plane" style="margin-right: 10px;"></i> 
+    <span id="toastText">Напиши мне в Telegram: @keenwiix</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
